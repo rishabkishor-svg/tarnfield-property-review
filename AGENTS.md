@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Product storage boundary
+- Keep Tarnfield workbench submissions, decisions, rules, role selection, and audit entries in browser `localStorage`; do not add an app-owned database unless the user changes this requirement.
