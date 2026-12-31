@@ -1,24 +1,22 @@
-# Tarnfield Property Review
+# Tarnfield Underwriting Workbench
 
-Build the app described in the attached spec file exactly as written (Tarnfield Commercial Property Underwriting Workbench).
+A commercial property underwriting workbench built to streamline submission triage, flag data conflicts and missing documentation, enforce authority tiers, and maintain a complete override audit trail.
 
-This project was built with [Lovable](https://lovable.dev).
+**Live Demo:** https://tarnfield-property-review.vercel.app *(replace with your exact Vercel URL)*
 
-## Build with Lovable
+## Key Features
+* **Submission Queue:** Track active commercial property submissions, same-day SLA targets, data conflicts, missing info, and human overrides from a single intake view.
+* **Case Workbench:** Review submission packets, inspect AI recommendations, and manage appetite reviews before quoting or declining.
+* **Authority Tiers & Governance:** Route referrals based on defined Total Insured Value (TIV) thresholds ($10M / $50M authority tiers).
+* **Audit & Compliance Log:** Record every underwriting decision and human override with mandatory rationale and actor attribution.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/5de9eca6-75d9-43e4-b5ac-41bde31e2f55).
+## Tech Stack
+* React + TypeScript
+* Vite / TanStack Start
+* Tailwind CSS
+* Deployed on Vercel
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+## Run Locally
+```bash
+npm install
 npm run dev
-```
