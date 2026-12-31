@@ -1089,7 +1089,7 @@ function Index() {
             <section className="border border-border bg-card">
               <div className="flex items-center justify-between border-b border-border px-4 py-3">
                 <div><h3 className="text-sm font-semibold">Decision and sync events</h3><p className="mt-1 text-xs text-muted-foreground">{appData.auditLog.length} immutable event{appData.auditLog.length === 1 ? "" : "s"} · stored in this browser</p></div>
-                <StatusBadge>{overrideCount} override{overrideCount === 1 ? "" : "s"}</StatusBadge>
+                <StatusBadge>{`${overrideCount} override${overrideCount === 1 ? "" : "s"}`}</StatusBadge>
               </div>
               {appData.auditLog.length > 0 ? (
                 <div className="overflow-x-auto">

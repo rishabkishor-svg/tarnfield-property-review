@@ -64,6 +64,8 @@ export type AuditEvent = {
   sourceVersion: string;
   rationale: string;
   policySyncStatus: string;
+  policyPayload: string | null;
+  policyResponse: string | null;
 };
 
 export const DEFAULT_RULES: RuleConfig = {
